@@ -1,0 +1,9 @@
+Pengujian,Hasil,Keterangan
+Balance,LULUS,Setiap nilai muncul tepat satu kali
+Bijective,LULUS,256/256 nilai unik
+NL,112,Target 112
+SAC,0.01611328125,"Rata-rata deviasi dari 0,5; makin kecil makin baik"
+BIC-NL,112,Target 112
+BIC-SAC,0.023786272321428572,"Rata-rata deviasi dari 0,5; makin kecil makin baik"
+LAP,0.0625,Makin kecil makin baik
+DAP,0.015625,Batas bawah differential uniformity 8-bit adalah 4/256

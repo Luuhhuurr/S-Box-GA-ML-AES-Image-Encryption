@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Alat lokal
+.claude/
+
+# Artikel jurnal pihak ketiga — bukan karya kelompok, hanya acuan.
+# Jangan diunggah karena memuat teks lengkap eksklusif penerbit.
+Paper1.pdf
+Paper2.pdf
+
+# OS
+Thumbs.db
+.DS_Store
